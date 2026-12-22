@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env
+.blender-toolkit/
+.DS_Store
